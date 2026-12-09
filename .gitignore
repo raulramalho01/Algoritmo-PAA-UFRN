@@ -6,3 +6,6 @@ mlsteiner/src/instancias/
 mlsteiner/src/*.txt
 mlsteiner/src/instancias_benchmark/
 mlsteiner/src/resultados/
+
+mlsteiner/src/resultados_meta/
+docs/metaheuristica/
